@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../Design/Style.css">
+        <script src="../JS/Script.js" defer></script>
+        <title>Patient Registration Form</title>
+    </head>
+
+    <body>
+        <div class="container">
+            <header class="header">
+                <img src="../Assets/logo.png" id="logo" alt="AIUB logo">
+                <div>
+                    <h1>Registration Form</h1>
+                    <p class="intro">Please provide your details to complete registration.</p>
+                </div>
+            </header>
+
+            <nav class="topnav" aria-label="Main navigation">
+                <a href="https://www.aiub.edu">Home</a>
+                <a href="https://www.portal.aiub.edu">Portal</a>
+            </nav>
+
+            <section class="video-card" aria-label="University virtual tour">
+                <video controls preload="metadata" poster="../Assets/Yolo21.png">
+                    <source src="../../../Teacher/Assets/AIUB%20Virtual%20Tour%20_%202021.mp4" type="video/mp4">
+                    Your browser does not support the video element.
+                </video>
+            </section>
+
+            <form onsubmit="return collect_data()">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <table>
+                <tr>
+                    <td> <label for="PatientName"> Patient Name: </label> </td>
+                    <td> <input type="text" id="PatientName" name="PatientName" placeholder="Enter your name" autocomplete="name">
+                    <p id="NameError" class="error-message" aria-live="polite"></p>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td> <label for="PatientAge"> Patient Age: </label> </td>
+                    <td> <input type="number" id="PatientAge" name="PatientAge" placeholder="Enter your age">
+                    <p id="AgeError" class="error-message" aria-live="polite"></p></td>
+                </tr>
+
+
+                <tr>
+                    <td> <label for="PatientEmail"> Patient Email: </label> </td>
+                    <td> <input type="email" id="PatientEmail" name="PatientEmail" placeholder="Enter your email" autocomplete="email">
+                    <p id="EmailError" class="error-message" aria-live="polite"></p></td>
+                </tr>
+
+                <tr>
+                    <td> <span class="field-label">Gender:</span> </td>
+                    <td>
+                     <label class="choice"><input type="radio" id="gender-male" name="Gender" value="Male"> Male</label>
+                     <label class="choice"><input type="radio" id="gender-female" name="Gender" value="Female"> Female</label>
+                     <p id="GenderError" class="error-message" aria-live="polite"></p>
+                    </td>
+                </tr>
+
+                 <tr>
+                    <td> <label for="Document"> Patient Medical History: </label> </td>
+                    <td> <input type="file" id="Document" name="Document"> </td>
+                </tr>
+
+                <tr>
+                    <td> <label for="DOB"> DOB: </label> </td>
+                    <td> <input type="date" id="DOB" name="DOB"> </td>
+                </tr>
+
+                <tr>
+                    <td> <label for="Address"> Address: </label> </td>
+                    <td> 
+                        <textarea id="Address" name="Address" rows="5"></textarea>
+                    </td>
+                </tr>
+
+                
+                <tr>
+                    <td> <label for="Citizenship">Citizenship:</label> </td>
+                    <td> 
+                        <select id="Citizenship" name="Citizenship">
+                            <option value="">Select an option</option>
+                            <option value="Bangladesh">Bangladesh</option>
+                            <option value="USA">USA</option>
+                            <option value="Canada">Canada</option>
+                            <option value="Australia">Australia</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td> <span class="field-label">Doctor Department:</span> </td>
+                    <td>
+                    <label class="choice"><input type="checkbox" id="Medicine" name="DOCDept" value="Medicine"> Medicine</label>
+                    <label class="choice"><input type="checkbox" id="Cardiac" name="DOCDept" value="Cardiac"> Cardiac</label>
+                    <p id="DeptError" class="error-message" aria-live="polite"></p>
+                    </td>
+                </tr>
+                    </table>
+                </fieldset>
+
+                <fieldset>
+                    <legend>User Profile</legend>
+                    <table>
+                <tr>
+                   <td> <label for="UserName"> User Name: </label> </td>
+                   <td> <input type="text" id="UserName" name="UserName" placeholder="Enter your username" autocomplete="username"> </td>
+                </tr>
+
+                  <tr>
+                   <td> <label for="Password"> Password: </label> </td>
+                   <td> <input type="password" id="Password" name="Password" placeholder="Enter your password" autocomplete="new-password"> </td>
+                </tr>
+                    </table>
+                </fieldset>
+
+                <div class="form-actions">
+                    <input type="submit" id="submit" value="Sign up">
+                    <input type="reset" id="reset" value="Reset">
+                </div>
+            </form>
+
+            <footer class="footer">
+                <p>Created in 2026</p>
+            </footer>
+        </div>
+    </body>
+</html>
