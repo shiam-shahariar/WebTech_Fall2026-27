@@ -67,12 +67,31 @@ function validatePassword(string $pass): string
         return "Passworn required";
 
     }
+    if(!preg_match("/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[\W_]).{8,}$/", $pass)){
+
+        return "Password must contain an uppercase letter, a lowercase letter, a number and a special character";
+    }
     
     return "";
 }
 
-$name = $mail = $phn = $uname = $pass = "";
-$nameErr = $mailErr = $phnErr = $unameErr = $passErr = "";
+function validateConfirmPassword(string $cpass, string $pass): string
+{
+
+    if($cpass = "" ){
+        
+        return "Confirm password";
+    }
+    if($cpass != $pass){
+
+        return "Password didn't match!";
+        
+    }
+    return "";
+}
+
+$name = $mail = $phn = $uname = $pass = $cpass = "";
+$nameErr = $mailErr = $phnErr = $unameErr = $passErr = $cpassErr = "";
 
 if ($_SERVER["REQUEST_METHOD"]?? ""){
 
@@ -81,14 +100,16 @@ if ($_SERVER["REQUEST_METHOD"]?? ""){
     $phn = trim($_POST["phn"]?? "");
     $uname = trim($_POST["uname"]?? "");
     $pass = trim($_POST["pass"]?? "");
+    $cpass = trim($_POST["cpass"]?? "");
 
     $nameErr = validateName($name);
     $mail = validateEmail($mail);
     $phnErr = validatePhone($phn);
     $unameErr = validateUserName($uname);
     $passErr = validatePassword($pass);
+    $cpassErr = validateConfirmPassword($cpass, $pass);
 
-    if( $nameErr == "" && $mail == "" && $phnErr == "" && $unameErr == "" && $passErr == ""){
+    if( $nameErr == "" && $mail == "" && $phnErr == "" && $unameErr == "" && $passErr == "" && $cpass == ""){
         header("Location: Login.php");
         exit ();
     }
