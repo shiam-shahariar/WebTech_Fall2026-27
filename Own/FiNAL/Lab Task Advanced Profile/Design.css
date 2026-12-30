@@ -1,0 +1,111 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 40px;
+    background-color: antiquewhite;
+    color: blue;
+}
+
+h1{
+    color: black;
+    margin-bottom: 10px;
+}
+
+form{
+    max-width: 480px;
+}
+
+label{
+    display: block;
+    margin-bottom: 5px;
+    color: blue;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 4px;
+    border-radius: 1px;
+    background-color: white;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+textarea{
+    height: 85px;
+    resize: vertical;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    width: auto;
+    margin-right: 5px;
+    margin-left: 8px;
+}
+
+.option-group{
+    margin-bottom: 4px;
+    color: black;
+}
+
+#submit{
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    width: auto;
+    margin-top: 10px;
+}
+
+.error{
+    display: block;
+    color: red;
+    font-size: 14px;
+    min-height: 18px;
+    margin-bottom: 10px;
+}
+
+.success{
+    color: green;
+}
+
+.profile-card{
+    max-width: 600px;
+    background-color: white;
+    border: 1px solid blue;
+    padding: 20px;
+    color: black;
+    margin-bottom: 16px;
+}
+
+.profile-pic{
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid blue;
+    display: block;
+    margin-bottom: 14px;
+}
+
+.profile-table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.profile-table th,
+.profile-table td{
+    text-align: left;
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+.profile-table th{
+    color: blue;
+    width: 38%;
+}
